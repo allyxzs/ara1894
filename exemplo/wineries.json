@@ -1,0 +1,34 @@
+{
+  "drivers": [
+    "Ana",
+    "Bruno",
+    "Carla"
+  ],
+  "start_time": "10:00",
+  "stops": [
+    {
+      "name": "Casa Aurora Vineyards",
+      "drive_min": 35,
+      "tasting": 45,
+      "minutes": 60
+    },
+    {
+      "name": "Quinta do Vale",
+      "drive_min": 25,
+      "tasting": 38,
+      "minutes": 50
+    },
+    {
+      "name": "Adega Serra Roxa",
+      "drive_min": 40,
+      "tasting": 52,
+      "minutes": 70
+    },
+    {
+      "name": "Vinhedo Lago Azul",
+      "drive_min": 20,
+      "tasting": 30,
+      "minutes": 45
+    }
+  ]
+}
